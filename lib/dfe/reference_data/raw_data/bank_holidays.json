@@ -421,5 +421,45 @@
     "id": "dc52a63b-db32-496e-8ea1-c0b7e6c40ac5",
     "title": "Boxing Day",
     "date": "2028-12-26"
+  },
+  {
+    "id": "5dddb3cc-5150-4a72-ac02-d77a11bede61",
+    "title": "New Year’s Day",
+    "date": "2029-01-01"
+  },
+  {
+    "id": "dd439ff9-40cc-45f3-b357-2b6477bfaa09",
+    "title": "Good Friday",
+    "date": "2029-03-30"
+  },
+  {
+    "id": "70063bfe-1c68-4c5f-98e5-a33c9f18b25e",
+    "title": "Easter Monday",
+    "date": "2029-04-02"
+  },
+  {
+    "id": "66ff12c8-8f8a-4ff9-b979-a484a447a577",
+    "title": "Early May bank holiday",
+    "date": "2029-05-07"
+  },
+  {
+    "id": "a78f9147-b762-48fa-813a-22eaa622e63b",
+    "title": "Spring bank holiday",
+    "date": "2029-05-28"
+  },
+  {
+    "id": "97bf7ebe-de74-485a-9607-c6f580aa7318",
+    "title": "Summer bank holiday",
+    "date": "2029-08-27"
+  },
+  {
+    "id": "92acec18-ff8b-49c3-8080-18a819a2bab2",
+    "title": "Christmas Day",
+    "date": "2029-12-25"
+  },
+  {
+    "id": "b50dcd29-0fda-4194-b34d-6eb54fdad75c",
+    "title": "Boxing Day",
+    "date": "2029-12-26"
   }
 ]
