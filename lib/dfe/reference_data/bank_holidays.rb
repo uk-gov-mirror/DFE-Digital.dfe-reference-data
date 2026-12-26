@@ -355,6 +355,38 @@ module DfE
         "dc52a63b-db32-496e-8ea1-c0b7e6c40ac5" => {
           title: "Boxing Day",
           date: DateTime.new(2028, 12, 26)
+        },
+        "1786d9a7-e2f1-4490-be8b-5195d18a4d68" => {
+          title: "New Year’s Day",
+          date: DateTime.new(2029, 1, 1)
+        },
+        "9070ec9d-84ad-4711-aff9-ecfe67ac8bcf" => {
+          title: "Good Friday",
+          date: DateTime.new(2029, 3, 30)
+        },
+        "bc4c0dff-46c6-44b4-9e4f-115aa0fdf8a3" => {
+          title: "Easter Monday",
+          date: DateTime.new(2029, 4, 2)
+        },
+        "ef0dc0c8-00dc-4f2b-bcfb-4a0c67296569" => {
+          title: "Early May bank holiday",
+          date: DateTime.new(2029, 5, 7)
+        },
+        "11fdcad1-a244-48c9-8ace-36bb4c9436bf" => {
+          title: "Spring bank holiday",
+          date: DateTime.new(2029, 5, 28)
+        },
+        "f5de5850-9ec2-457c-87b1-157c4292b3e5" => {
+          title: "Summer bank holiday",
+          date: DateTime.new(2029, 8, 27)
+        },
+        "a876e2b2-f9f4-417a-953d-47eabd01c3fa" => {
+          title: "Christmas Day",
+          date: DateTime.new(2029, 12, 25)
+        },
+        "8a728931-5f55-432b-93ac-718b40700d1a" => {
+          title: "Boxing Day",
+          date: DateTime.new(2029, 12, 26)
         }
       }.freeze
 
